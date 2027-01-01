@@ -10,7 +10,7 @@ import joblib
 # ==========================================
 
 BASE_DIR = Path(__file__).resolve().parent
-MODEL_PATH = BASE_DIR / "outputs" / "demand_model.pkl"
+MODEL_PATH = BASE_DIR / "models" / "demand_model.pkl"
 
 st.set_page_config(
     page_title="DemandCast | AI Forecasting",
