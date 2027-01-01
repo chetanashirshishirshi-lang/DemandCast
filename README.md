@@ -44,3 +44,7 @@ To forecast future product demand and support better business decisions.
 
 ### Academic Submission
 Developed as a BCA Academic Project.
+
+## Live Dashboard
+
+[Open DemandCast Dashboard](https://demandcast-ml.streamlit.app)
